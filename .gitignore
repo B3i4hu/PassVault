@@ -1,0 +1,23 @@
+# Build directories
+build/
+out/
+.cache/
+
+# vcpkg artifacts
+vcpkg_installed/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+CMakeSettings.json
+CMakeUserPresets.json
+
+# Compile commands
+compile_commands.json
+
+# Project artifacts
+*.kpv2
+*.kpv2.bak
+*.log

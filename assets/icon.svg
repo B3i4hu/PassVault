@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a6dd6"/>
+      <stop offset="1" stop-color="#1d3a8a"/>
+    </linearGradient>
+    <linearGradient id="keyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9ab4ee"/>
+      <stop offset="1" stop-color="#5a7fd6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- shield -->
+  <path d="M128 36 L204 64 L204 132 C204 178 172 210 128 224 C84 210 52 178 52 132 L52 64 Z"
+        fill="url(#shieldGrad)" stroke="#5b8bf0" stroke-width="2"/>
+
+  <!-- inner shield highlight -->
+  <path d="M128 50 L190 73 L190 132 C190 170 164 198 128 210 C92 198 66 170 66 132 L66 73 Z"
+        fill="none" stroke="#bcd0ff" stroke-width="1" opacity="0.4"/>
+
+  <!-- keyhole circle -->
+  <circle cx="128" cy="116" r="22" fill="#0e1118"/>
+  <circle cx="128" cy="116" r="14" fill="url(#keyGrad)"/>
+  <!-- keyhole slot -->
+  <path d="M122 122 L122 158 L128 168 L134 158 L134 122 Z" fill="#0e1118"/>
+  <path d="M124 130 L124 156 L128 162 L132 156 L132 130 Z" fill="url(#keyGrad)"/>
+</svg>

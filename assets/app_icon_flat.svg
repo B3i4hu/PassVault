@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Flat variant for small sizes (taskbar 16x16 / 32x32) -->
+  <path d="M32 9 L51 16 L51 33 C51 45 43 53 32 56 C21 53 13 45 13 33 L13 16 Z"
+        fill="#3a6dd6" stroke="#5b8bf0" stroke-width="1"/>
+  <circle cx="32" cy="29" r="6" fill="#0e1118"/>
+  <circle cx="32" cy="29" r="3.5" fill="#9ab4ee"/>
+  <path d="M30 31 L30 42 L32 45 L34 42 L34 31 Z" fill="#0e1118"/>
+</svg>

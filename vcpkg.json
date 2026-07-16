@@ -1,0 +1,16 @@
+{
+  "name": "passvault",
+  "version": "0.1.0",
+  "description": "PassVault — a modern, local-first password manager (AES-256-GCM + Argon2id, ImGui UI)",
+  "dependencies": [
+    "openssl",
+    "argon2",
+    "glfw3",
+    {
+      "name": "imgui",
+      "features": ["glfw-binding", "opengl3-binding"]
+    },
+    "nlohmann-json",
+    "gtest"
+  ]
+}
