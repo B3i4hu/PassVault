@@ -1,6 +1,8 @@
 # PassVault
 
-A modern, local-first password manager written in C++17.
+PassVault is a local-first password manager for Windows. It encrypts your credentials with AES-256-GCM and Argon2id into a single .kpv2 file. No cloud, no subscription, no telemetry — you own your data, full stop.
+
+PassVault is for people who don't need cross-device sync and want radical simplicity. Your vault is just a file — back it up with a USB stick, an encrypted archive, or a private NAS. No server to trust, no account to lose, no background process phoning home.
 
 - **Crypto**: AES-256-GCM authenticated encryption, Argon2id key derivation (t=3, m=64 MiB, p=4).
 - **Storage**: Block-encrypted `.kpv2` file with separate nonce per block, HMAC-SHA256 footer for tamper detection.
