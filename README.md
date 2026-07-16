@@ -8,6 +8,14 @@ A modern, local-first password manager written in C++17.
 - **Build**: CMake + vcpkg manifest mode.
 - **Platform**: Windows (x64).
 
+## Demo
+
+![](./assets/screenshots/main.png)
+![](./assets/screenshots/FirstRun.png)
+![](./assets/screenshots/main.png)
+![](./assets/screenshots/NewEntry.png)
+![](./assets/screenshots/Unlock.png)
+
 ## Build (Windows)
 
 Prerequisites:
