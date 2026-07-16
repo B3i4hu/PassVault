@@ -6,7 +6,7 @@ PassVault is for people who don't need cross-device sync and want radical simpli
 
 - **Crypto**: AES-256-GCM authenticated encryption, Argon2id key derivation (t=3, m=64 MiB, p=4).
 - **Storage**: Block-encrypted `.kpv2` file with separate nonce per block, HMAC-SHA256 footer for tamper detection.
-- **UI**: Dear ImGui desktop application (GLFW + OpenGL3 backend).
+- **UI**: Dear ImGui desktop application (GLFW + OpenGL3/DirectX11 backend).
 - **Build**: CMake + vcpkg manifest mode.
 - **Platform**: Windows (x64).
 
