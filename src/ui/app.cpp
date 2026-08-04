@@ -587,6 +587,7 @@ void App::render_first_run() {
 }
 
 void App::render_toolbar() {
+    ImGui::PushID("##toolbar");
     // ── Entry group ──
     if (ImGui::Button("+ New")) {
         edit_payload_ = {};
@@ -606,10 +607,8 @@ void App::render_toolbar() {
         pending_action_ = PendingAction::OpenVault;
 
     ImGui::SameLine();
-    ImGui::PushID("toolbar_new_vault");
     if (ImGui::Button("New Vault"))
         pending_action_ = PendingAction::NewVault;
-    ImGui::PopID();
 
     ImGui::SameLine(); ImGui::Text("|"); ImGui::SameLine();
 
@@ -632,6 +631,7 @@ void App::render_toolbar() {
 
     // ── Status ──
     ImGui::TextDisabled("Entries: %d", static_cast<int>(vault_->entries().size()));
+    ImGui::PopID();
 }
 
 void App::render_browse() {
@@ -701,17 +701,16 @@ void App::render_browse() {
 
         for (int idx : matches) {
             const auto& e = entries[idx];
+            ImGui::PushID(e.id.c_str());
             ImGui::TableNextRow();
             ImGui::TableNextColumn();
 
             // Checkbox for batch selection.
             bool checked = checked_ids_.count(e.id) > 0;
-            ImGui::PushID(e.id.c_str());
             if (ImGui::Checkbox("##ck", &checked)) {
                 if (checked) checked_ids_.insert(e.id);
                 else         checked_ids_.erase(e.id);
             }
-            ImGui::PopID();
 
             ImGui::TableNextColumn();
             bool sel = (selected_index_ == idx);
@@ -853,6 +852,7 @@ void App::render_browse() {
             std::string modified_str = fmt_local(e.modified);
             ImGui::TextUnformatted(modified_str.c_str());
             try_copy(modified_str);
+            ImGui::PopID();
         }
         ImGui::EndTable();
     }
